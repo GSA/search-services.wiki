@@ -36,6 +36,16 @@ View Docker disk usage:
 
     $ docker system df --verbose
 
+# Running commmands in containers
+
+Execute a command in a running container:
+
+$ docker compose exec elasticsearch6 ...
+
+Fire up a bash shell within a container:
+
+$ docker compose exec elasticsearch6 bash
+
 # Housekeeping
 
 Remove stopped containers, dangling images, unused networks, etc.
