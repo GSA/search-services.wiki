@@ -64,7 +64,7 @@ Remove stopped containers, dangling images, unused networks, etc.
     
 1. Remove the relevant Elasticsearch volume:
 
-    `$ docker volume rm search-gov_es_6_data`
+    `$ docker volume rm search-services_es_6_data`
     
 1. Start everything up again:
 
@@ -81,6 +81,7 @@ Remove stopped containers, dangling images, unused networks, etc.
       }
     }
 ```
+(NB: The Kibana web interface of the locally running Elasticsearch container is usually available at localhost:5601.)
 
 # Troubleshooting
 
