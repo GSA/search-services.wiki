@@ -52,7 +52,9 @@ Remove stopped containers, dangling images, unused networks, etc.
 
     $ docker system prune
 
-## Recreate an Elasticsearch cluster (useful for restarting a trial license)
+## Recreate an Elasticsearch cluster
+
+Certain features require an active trial license, which is valid for 30 days. If your license expires, you will need to rebuild your local cluster:
 
 1. Shut everything down:
 
