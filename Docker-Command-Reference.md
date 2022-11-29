@@ -14,6 +14,10 @@ Restart a service:
 
     docker compose restart mysql
 
+Restart all services:
+
+    docker compose restart
+
 # General info
 
 View stats on running containers:
