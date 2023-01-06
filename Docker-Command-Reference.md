@@ -44,11 +44,11 @@ View Docker disk usage:
 
 Execute a command in a running container:
 
-    docker compose exec elasticsearch6 ...
+    docker compose exec elasticsearch7 ...
 
 Fire up a bash shell within a container:
 
-    docker compose exec elasticsearch6 bash
+    docker compose exec elasticsearch7 bash
 
 # Housekeeping
 
@@ -66,7 +66,7 @@ Certain features require an active trial license, which is valid for 30 days. If
     
 1. Force-remove the relevant Elasticsearch container & volume:
 
-    `docker compose rm -f elasticsearch6 ; docker volume rm search-services_es_6_data`
+    `docker compose rm -f elasticsearch7 ; docker volume rm search-services_es_7_data`
         
 1. Start everything up again:
 
