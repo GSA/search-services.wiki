@@ -88,7 +88,7 @@ Certain features require an active trial license, which is valid for 30 days. If
 1. In the search-gov root directory, [rebuild your Elasticsearch indices](https://github.com/GSA/search-gov#elasticsearch-indexes):
 ```
 rake usasearch:elasticsearch:create_indexes
-rake 'usasearch:elasticsearch:index_all[BoostedContent+FeaturedCollection+FederalRegisterDocument+IndexedDocument+NewsItem+SaytSuggestion+Tweet]'
+rake 'usasearch:elasticsearch:index_all[BoostedContent+FeaturedCollection+FederalRegisterDocument+IndexedDocument+NewsItem+SaytSuggestion]'
 ```
 
 # Troubleshooting
